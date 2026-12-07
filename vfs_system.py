@@ -1,4 +1,3 @@
-"""VFS mini: sistem file buatan sendiri di dalam satu file (disk.vfs)."""
 import math
 import os
 import struct
